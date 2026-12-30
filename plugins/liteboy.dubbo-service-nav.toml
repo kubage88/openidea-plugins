@@ -15,3 +15,8 @@ sha256 = "f80dbe39841647055cf6c6088990aec74864eb770e177f8827c6ccf515367dba"
 version = "0.1.2"
 package = "https://github.com/kubage88/openidea-dubbo-service-nav/releases/download/v0.1.2/liteboy.dubbo-service-nav-0.1.2.oiplugin"
 sha256 = "6059cf0bc2971893786895ef99fc60c90779f749c6d68ca1bc50feeaad8bb9ab"
+
+[[versions]]
+version = "0.1.3"
+package = "https://github.com/kubage88/openidea-dubbo-service-nav/releases/download/v0.1.3/liteboy.dubbo-service-nav-0.1.3.oiplugin"
+sha256 = "53b349c7cde6cab6630ba473fed6d72f633e95dfc263112d69fb608f427b40e1"
