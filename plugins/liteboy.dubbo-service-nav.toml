@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.1.0"
 package = "https://github.com/kubage88/openidea-dubbo-service-nav/releases/download/v0.1.0/liteboy.dubbo-service-nav-0.1.0.oiplugin"
 sha256 = "611b487ce3669e86e6afe303b1258bf1e0e34f9961c265e476b66ffb77aeded0"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/kubage88/openidea-dubbo-service-nav/releases/download/v0.1.1/liteboy.dubbo-service-nav-0.1.1.oiplugin"
+sha256 = "f80dbe39841647055cf6c6088990aec74864eb770e177f8827c6ccf515367dba"
